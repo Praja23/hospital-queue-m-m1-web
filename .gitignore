@@ -1,0 +1,11 @@
+vendor/
+.env
+*.log
+cache/
+tmp/
+uploads/
+.DS_Store
+.vscode/
+.idea/
+*.sql
+!database.sql
